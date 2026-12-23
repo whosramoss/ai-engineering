@@ -362,6 +362,7 @@
 | Corti           | [corti.ai](https://corti.ai)                                               | Real-time voice analysis for emergency response.     |
 | Aiva            | [aivahealth.com](https://aivahealth.com)                                   | AI assistant for patient care.                       |
 | Viz.ai          | [viz.ai](https://viz.ai)                                                   | AI platform for stroke detection and treatment.      |
+| HealthVietnam   | [healthvietnam.com](https://healthvietnam.com)                             | Free clinical calculators (60), 52 quizzes, 134,700+ Vietnam facilities & Remote MCP (Zero-PHI, educational). |
 
 ---
 
